@@ -126,10 +126,13 @@
 # def multiply(a,b,c):
 #     print (a * b * c)
 
-def multiply(a,b,c):
-    print (a * b * c)
+# def multiply(a,b,c):
+#     print (a * b * c)
 
-print(multiply(5,4,6))
+# print(multiply(5,4,6))
+
+
+
 
 
 
