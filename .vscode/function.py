@@ -133,10 +133,44 @@
 
 
 
+# def calculate():
+#     a = int(input("Enter value of a:"))
+#     b = int(input("enter value of b:"))
+
+#     print(a+b)
+#     print(a-b)
+#     print(a*b)
+#     print(a/b)
+
+# calculate()    
+
+
+# def add(a,b):
+#     print(a+b)
+
+# def add(a,b):
+#     return a + b
+
+# result = add(3,5)
+
+# result = 5 
+# name = "sagar"
+# a = 5.6
+
+# print(result) 
 
 
 
-    
+# default argument :- jab ham function define krte samay parameter ko phle se
+# default value de dete h 
+# to use default argument khte h 
+
+
+def greet(name="student"):
+    print("hello",name)
+
+greet("aman")
+greet()
 
 
 
