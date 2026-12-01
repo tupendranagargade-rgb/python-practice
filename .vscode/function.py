@@ -166,11 +166,14 @@
 # to use default argument khte h 
 
 
-def greet(name="student"):
-    print("hello",name)
+# def greet(name="student"):
+#     print("hello",name)
 
-greet("aman")
-greet()
+# greet("aman")
+# greet()
+
+
+   
 
 
 

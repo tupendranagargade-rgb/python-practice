@@ -36,29 +36,32 @@
 
 #  calculator
 
-a = float(input("enter number 1:"))
-b = float(input("enter number 2:"))
+# a = float(input("enter number 1:"))
+# b = float(input("enter number 2:"))
 
-operator = input("enter operator(+,_,*,/): ")
+# operator = input("enter operator(+,_,*,/): ")
 
-if operator == "+" :
-    print("addition:", a + b)
+# if operator == "+" :
+#     print("addition:", a + b)
 
-elif operator == "-":
-    print("substraction:", a - b)
+# elif operator == "-":
+#     print("substraction:", a - b)
 
-elif operator ==  "*":
-    print("multiplication", a * b)
+# elif operator ==  "*":
+#     print("multiplication", a * b)
 
-elif operator == "/":
-    if b != 0:
-        print("division", a / b)
+# elif operator == "/":
+#     if b != 0:
+#         print("division", a / b)
 
-    else:
-        print("cannot devide by zero")
+#     else:
+#         print("cannot devide by zero")
 
-else:
-    print("invalid operator")        
+# else:
+#     print("invalid operator")        
+
+
+
 
 
 
