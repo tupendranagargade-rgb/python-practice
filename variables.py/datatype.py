@@ -13,8 +13,9 @@
 
 # how to get type of variable in python
 
-a=2
-b =3.5 
-c= "sagar"
+# a=2
+# b =3.5 
+# c= "sagar"
 
-print(type(a), type(b), type(c))
+# print(type(a), type(b), type(C))
+
